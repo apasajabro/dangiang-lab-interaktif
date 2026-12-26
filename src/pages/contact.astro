@@ -1,0 +1,18 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { studio } from '../data/studio';
+---
+<BaseLayout title="Contact" description="Contact Dangiang Lab Interaktif in Subang, West Java, to discuss web, mobile or digital product work.">
+  <section class="shell page-heading">
+    <h1>Contact</h1>
+    <p class="lead">Tell us what you’re building or where an existing product needs work.</p>
+  </section>
+  <section class="shell detail-row contact-row" id="inquiries">
+    <h2>Project inquiries</h2>
+    <div class="prose">
+      <p>Share a short description of the project, who it’s for and any timeline you have in mind.</p>
+      <a class="text-link email" href={'mailto:' + studio.email}>{studio.email} <span aria-hidden="true">↗</span></a>
+      <p>{studio.location}</p>
+    </div>
+  </section>
+</BaseLayout>

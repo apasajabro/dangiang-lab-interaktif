@@ -1,0 +1,16 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { studio } from '../data/studio';
+---
+<BaseLayout title="Privacy Center" description="Find privacy information and contact details for Dangiang Lab Interaktif.">
+  <section class="shell page-heading">
+    <h1>Privacy Center</h1>
+    <p class="lead">Privacy information for the Dangiang Lab Interaktif website and applications.</p>
+  </section>
+  <div class="shell prose policy">
+    <h2>Website</h2>
+    <p><a href="/privacy-policy/">Read the Website Privacy Policy</a>.</p>
+    <h2>Applications</h2>
+    <p>App-specific policies will appear here when published. For an application privacy question, email <a href={'mailto:' + studio.email}>{studio.email}</a> and include the application name.</p>
+  </div>
+</BaseLayout>

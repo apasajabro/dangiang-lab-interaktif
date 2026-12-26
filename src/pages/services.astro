@@ -1,0 +1,19 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Inquiry from '../components/Inquiry.astro';
+import { services } from '../data/studio';
+---
+<BaseLayout title="Services" description="Web and mobile development, software implementation, technical support, and UI/UX improvement from Dangiang Lab Interaktif.">
+  <section class="shell page-heading">
+    <h1>Services</h1>
+    <p class="lead">We help teams build new products and improve the systems they already use.</p>
+  </section>
+  <div class="shell service-details">
+    {services.map(({ id, title, details }) => (
+      <section id={id} class="detail-row">
+        <h2>{title}</h2><p>{details}</p>
+      </section>
+    ))}
+  </div>
+  <Inquiry />
+</BaseLayout>

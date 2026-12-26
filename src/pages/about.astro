@@ -1,0 +1,20 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Inquiry from '../components/Inquiry.astro';
+import { studio } from '../data/studio';
+---
+<BaseLayout title="About" description="Meet Dangiang Lab Interaktif, a technology and digital development company based in Subang, Indonesia.">
+  <section class="shell page-heading">
+    <p class="eyebrow">{studio.location}</p>
+    <h1>About Dangiang</h1>
+    <p class="lead">We are a technology and digital development company helping businesses, organizations and product owners build practical software.</p>
+  </section>
+  <section class="shell split section-space about-body">
+    <h2>Our approach</h2>
+    <div class="prose">
+      <p>We develop websites, mobile applications and digital systems for everyday operations. We start by understanding what people need to do, then turn those needs into clear interfaces and maintainable software.</p>
+      <p>We also improve existing products through technical setup, ongoing support and usability work. Our goal is to help organizations adopt technology they can use and maintain over time.</p>
+    </div>
+  </section>
+  <Inquiry />
+</BaseLayout>
